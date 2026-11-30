@@ -11,6 +11,10 @@
   - ポートフォリオサイト制作（WordPress）
   - ポートフォリオサイト制作（Claude Code）
   - ポートフォリオサイト制作（Spring Boot）
+  - ポートフォリオサイト制作（daytra_chuukyuu04）
+  - README.md作成（daytra_chuukyuu01）
+  - README.md作成（daytra_chuukyuu02）
+  - README.md作成（daytra_chuukyuu03）
 - 資格関係
   - LinuC レベル1
   - AWS SAP
