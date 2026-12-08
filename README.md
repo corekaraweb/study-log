@@ -5,8 +5,9 @@
 
 # 現在進行中のタスク（2026年12月8日時点）
 
+- 個人事業関係
+  - 営業用サイト改修（WordPress） 
 - ポートフォリオ関係
-  - 営業用サイト更新
   - ポートフォリオサイト制作（Laravel+React）
   - ポートフォリオサイト制作（React+TypeScript）
   - ポートフォリオサイト制作（WordPress）
@@ -17,9 +18,15 @@
   - README.md作成（daytra_chuukyuu02）
   - README.md作成（daytra_chuukyuu03）
 - 資格関係
+  - 社会福祉士
   - LinuC レベル1
   - AWS SAP
-  - 社会福祉士
+  - MOS Excel 365
+  - MOS Excel 365 Expert
+  - MOS Word 365
+  - MOS Word 365 Expert
+  - 秘書検定3級
+  - 秘書検定2級
 - 技術関係
   - React
   - TypeScript
@@ -31,8 +38,13 @@
   - LLMO・AIO
   - SNSマーケティング
 - Progate
-  - 教材把握（フロントエンド）
-  - 教材把握（バックエンド） 
+  - 教材把握（JavaScript）
+  - 教材把握（PHP・SQL）
+- 放送大学関係
+  - 産業・組織心理学（単位認定試験）
+  - 社会・集団・家族心理学 （単位認定試験）
+  - 精神分析とユング心理学（単位認定試験）
+  - 中高年の心理臨床（単位認定試験）
 - その他
   - Qiita記事更新
   - Zenn記事更新
