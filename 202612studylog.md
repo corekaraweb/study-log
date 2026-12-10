@@ -1,5 +1,27 @@
 # 2026年12月 学習ログ
 
+## 2026年12月10日
+
+- Progate（JavaScript）
+- 個人サイトの別ドメインへの移行
+
+### 今日のコメント
+
+ProgateのJavaScript結構難しいな。<br>
+課題の説明文もわかりにくいし、プレビュー画面と完成画面の閲覧もやりにくい。<br>
+もうちょっとましなUIにできそうなんやけど。<br>
+個人サイトの別ドメインへの移行もあらかた終了。<br>
+Search ConsoleやGA4の移行も済ませました。<br>
+<br>
+【引っ越し前】https://photo-mamire.jp/ 【引っ越し後】https://photo-mamire.corekara-web.net/ <br>
+【引っ越し前】https://ojisan-ai.jp/ 【引っ越し後】https://ojisan-ai.corekara-web.net/ <br>
+【引っ越し前】https://oreflix.hideki-murakami.pro/ 【引っ越し後】https://oreflix.corekara-web.net/ <br>
+【引っ越し前】https://fukushi-itlabo.net/ 【引っ越し後】https://fukushi-itlabo.corekara-web.net/ <br>
+<br>
+こんな感じになりました！<br>
+メインのポートフォリオは https://hideki-murakami.pro/ に残してあります。<br>
+エックスサーバーではなく、さくらのVPSで動かしているので、勉強も兼ねていろいろ実験して遊びます。
+
 ## 2026年12月9日
 
 - 個人サイトの別ドメインへの移行
