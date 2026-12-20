@@ -3,12 +3,14 @@
 2026年4月から始めた勉強ログです。<br>
 月ごとに管理しています。
 
-# 現在進行中のタスク（2026年12月18日時点）
+# 現在進行中のタスク（2026年12月20日時点）
 
 - 個人事業関係
   - サービス内容詳細作成
   - サービス別料金表作成
+  - 新しいデザインの名刺を作る
 - ポートフォリオ関係
+  - 2028年度版ポートフォリオのデザイン制作
   - ポートフォリオサイト制作（Laravel+React）
   - ポートフォリオサイト制作（React+TypeScript）
   - ポートフォリオサイト制作（WordPress）
@@ -23,7 +25,6 @@
   - LinuC レベル1
   - LinuC レベル2
   - LinuC レベル3
-  - AWS SAP
   - 心理学検定1級
   - 心理学検定特1級
   - MOS Excel 365
@@ -32,6 +33,26 @@
   - MOS Word 365 Expert
   - 秘書検定3級
   - 秘書検定2級
+  - AWS関係
+    - AWS Certified Developer - Associate（DVA）
+    - AWS Certified Data Engineer - Associate（DEA）
+    - AWS Certified CloudOps Engineer - Associate（SOA）
+    - AWS Certified Machine Learning Engineer - Associate（MLA）
+    - AWS Certified Generative AI Developer - Professional（AIP）
+    - AWS Certified DevOps Engineer - Professional（DOP）
+    - AWS Certified Solutions Architect - Professional（SAP）
+    - AWS Certified Security - Specialty（SCS）
+    - AWS Certified AI Business Strategist（AIB）
+    - AWS アプリケーションネットワークの実証
+    - AWS インシデント対応の実証
+    - AWS エージェンティック AI の実証
+    - AWS エージェンティック AI のためのデータベースの実証
+    - AWS エージェントアイデンティティ保護の実証
+    - AWS サーバーレスの実証
+    - AWS データストリーミングの実証
+    - AWS データビジュアライゼーションの実証
+    - AWS データレイクハウスの実証
+    - AWS MLOps の実証
 - 技術関係
   - React
   - TypeScript
