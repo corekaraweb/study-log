@@ -1,62 +1,86 @@
-# このリポジトリについて
+# このリポジトリについて（整理中！！）
 
-2026年4月から始めた勉強ログです。<br>
+2026年4月から始めた開発・勉強ログです。<br>
 月ごとに管理しています。
 
-# 現在進行中のタスク（2026年12月20日時点）
+# 現在進行中のタスク（2026年12月22日時点）
 
-- 個人事業（コレカラウェブ）関係
+- 個人事業
+- ポートフォリオ作成
+- 資格取得
+- スキルアップ
+- 放送大学
+- メディア運営
+- その他
+
+## 個人事業
+
+2018年4月に開業した個人事業を再開する
+
+- TODO
   - サービス内容詳細作成
   - サービス別料金表作成
   - 新しいデザインの名刺を作る
   - 顧客リストDB作成
-- 個人事業（ほろり経営情報研究所）関係
-  - ドメイン取得 
-- ポートフォリオ関係
-  - 2028年度版ポートフォリオのデザイン制作
-  - 2027年度版ポートフォリオ（React+TypeScript）
-  - 写真まみれ（WordPress）
-  - Oreflix（Claude Code）
-  - ポートフォリオサイト制作（Laravel+React）
-  - ポートフォリオサイト制作（Spring Boot）
-  - ポートフォリオサイト制作（daytra_chuukyuu04）
-  - README.md作成（daytra_chuukyuu01）
-  - README.md作成（daytra_chuukyuu02）
-  - README.md作成（daytra_chuukyuu03）
-- 資格関係
-  - 社会福祉士
+  - ドメイン取得
+
+## ポートフォリオ作成
+
+以下の5つのポートフォリオを制作する
+
+- Engineer In Training（React+TypeScript）
+- 写真まみれ（WordPress）
+- Oreflix（Claude Code）
+- ポートフォリオサイト制作（Laravel+React）
+- ポートフォリオサイト制作（Spring Boot）
+
+※2028年公開用ポートフォリオの開発も始める（2027年以降）
+※デイトラの課題も体裁を整える
+
+## 資格取得
+
+- IT
+  - 情報処理安全確保支援士
   - LinuC レベル1
   - LinuC レベル2
   - LinuC レベル3
-  - 情報処理安全確保支援士
-  - 心理学検定1級
-  - 心理学検定特1級
   - MOS Excel 365
   - MOS Excel 365 Expert
   - MOS Word 365
   - MOS Word 365 Expert
+- AWS関係
+  - AWS Certified Developer - Associate（DVA）
+  - AWS Certified Data Engineer - Associate（DEA）
+  - AWS Certified CloudOps Engineer - Associate（SOA）
+  - AWS Certified Machine Learning Engineer - Associate（MLA）
+  - AWS Certified Generative AI Developer - Professional（AIP）
+  - AWS Certified DevOps Engineer - Professional（DOP）
+  - AWS Certified Solutions Architect - Professional（SAP）
+  - AWS Certified Security - Specialty（SCS）
+  - AWS Certified AI Business Strategist（AIB）
+  - AWS アプリケーションネットワークの実証
+  - AWS インシデント対応の実証
+  - AWS エージェンティック AI の実証
+  - AWS エージェンティック AI のためのデータベースの実証
+  - AWS エージェントアイデンティティ保護の実証
+  - AWS サーバーレスの実証
+  - AWS データストリーミングの実証
+  - AWS データビジュアライゼーションの実証
+  - AWS データレイクハウスの実証
+  - AWS MLOps の実証
+- 就労支援
+  - 社会福祉士
+  - 心理学検定1級
+  - 心理学検定特1級
   - 秘書検定3級
   - 秘書検定2級
-  - AWS関係
-    - AWS Certified Developer - Associate（DVA）
-    - AWS Certified Data Engineer - Associate（DEA）
-    - AWS Certified CloudOps Engineer - Associate（SOA）
-    - AWS Certified Machine Learning Engineer - Associate（MLA）
-    - AWS Certified Generative AI Developer - Professional（AIP）
-    - AWS Certified DevOps Engineer - Professional（DOP）
-    - AWS Certified Solutions Architect - Professional（SAP）
-    - AWS Certified Security - Specialty（SCS）
-    - AWS Certified AI Business Strategist（AIB）
-    - AWS アプリケーションネットワークの実証
-    - AWS インシデント対応の実証
-    - AWS エージェンティック AI の実証
-    - AWS エージェンティック AI のためのデータベースの実証
-    - AWS エージェントアイデンティティ保護の実証
-    - AWS サーバーレスの実証
-    - AWS データストリーミングの実証
-    - AWS データビジュアライゼーションの実証
-    - AWS データレイクハウスの実証
-    - AWS MLOps の実証
+      
+## スキルアップ
+
+- Progate
+  - 教材把握（JavaScript）
+  - 教材把握（PHP）
+  - 教材把握（SQL）
 - 技術関係
   - React
   - TypeScript
@@ -67,21 +91,24 @@
 - マーケティング・SNS関係
   - LLMO・AIO
   - SNSマーケティング
-- Progate
-  - 教材把握（JavaScript）
-  - 教材把握（PHP）
-  - 教材把握（SQL）
-- 放送大学関係
-  - 産業・組織心理学（単位認定試験）
-  - 社会・集団・家族心理学 （単位認定試験）
-  - 精神分析とユング心理学（単位認定試験）
-  - 中高年の心理臨床（単位認定試験）
-- その他
-  - Qiita記事更新
-  - Zenn記事更新
-  - 福祉ブログ更新
-  - 写真ブログ更新
-  - AIブログ更新
+
+## 放送大学
+
+2027年1月に単位認定試験（心理と教育コース）
+
+- 産業・組織心理学
+- 社会・集団・家族心理学
+- 精神分析とユング心理学
+- 中高年の心理臨床
+
+## メディア運営
+
+- 福祉ITラボ
+- 写真まみれ
+- おじさんAi
+- Zenn
+- Qiita
+- Note
 
 # 使用している学習教材
 
